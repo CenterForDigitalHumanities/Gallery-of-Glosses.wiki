@@ -30,4 +30,4 @@ The important connections upon which Gallery of Glosses relies are listed here. 
 ## Lists
 
 1. **Managed List of Glosses** URL: https://store.rerum.io/v1/id/610c54deffce846a83e70625
-1. **Managed List of Witnesses** URL: https://store.rerum.io/v1/id/123123
+1. **Managed List of Witnesses** URL: https://store.rerum.io/v1/id/610c54deffce846a83e70625
